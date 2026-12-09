@@ -19,7 +19,7 @@
     "file"
   ],
   "author": "grenudi",
-  "license": "MIT",
+  "license": "0BSD",
   "dependencies": {},
   "devDependencies": {
     "eslint": "^6.6.0",
